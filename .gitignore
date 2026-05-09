@@ -37,6 +37,12 @@ pip-wheel-metadata/
 # Jupyter
 .ipynb_checkpoints
 
+# Image folders (raw data)
+data/raw_frames/fall/
+data/raw_frames/normal/
+data/keypoints/
+models/
+
 # System files
 .DS_Store
 Thumbs.db
