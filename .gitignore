@@ -41,6 +41,7 @@ pip-wheel-metadata/
 data/raw_frames/fall/
 data/raw_frames/normal/
 data/keypoints/
+data/models/
 models/
 
 # System files
